@@ -23,7 +23,7 @@ bytebuddy = "1.18.12"
 objenesis = "3.6"
 
 # Rundeck version
-rundeck-core = "7.0.0-SNAPSHOT"
+rundeck-core = "7.0.0-alpha1-20261211"
 
 [libraries]
 # Security overrides
