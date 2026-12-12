@@ -16,8 +16,6 @@ jobs:
         if: "!contains(github.ref, 'refs/tags')"
       - name: Grant execute permission for gradlew
         run: chmod +x gradlew
-
-
       - name: Build with Gradle
         run: ./gradlew build
       - name: Copy Artifact for integration test

@@ -2,7 +2,6 @@ on:
   push:
     tags:
       - '*.*.*'
-      - '!*-alpha*'
 
 name: Publish Release
 
